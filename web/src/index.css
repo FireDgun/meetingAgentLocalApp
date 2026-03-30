@@ -1,0 +1,52 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface-base text-white font-sans antialiased;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface-card/80 backdrop-blur-[16px] border border-surface-border rounded-2xl;
+  }
+
+  .btn-primary {
+    @apply bg-accent hover:bg-accent-light text-white font-medium px-6 py-2.5 rounded-full transition-all duration-200 ease-out hover:shadow-lg hover:shadow-accent/25;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-card hover:bg-surface-hover text-white font-medium px-6 py-2.5 rounded-lg border border-surface-border transition-all duration-200 ease-out;
+  }
+
+  .input-field {
+    @apply w-full bg-surface-elevated border border-surface-border rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all duration-200;
+  }
+
+  .skeleton {
+    @apply animate-pulse bg-surface-hover rounded;
+  }
+}

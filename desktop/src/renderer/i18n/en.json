@@ -1,0 +1,120 @@
+{
+  "app": {
+    "name": "MeetingMind"
+  },
+  "auth": {
+    "signInToContinue": "Sign in to continue",
+    "createYourAccount": "Create your account",
+    "createAccount": "Create Account",
+    "signIn": "Sign In",
+    "signingIn": "Signing in...",
+    "creatingAccount": "Creating account...",
+    "email": "Email",
+    "password": "Password",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "createOne": "Create one",
+    "serverSettings": "Server settings",
+    "apiUrl": "API URL",
+    "demo": "Demo: demo@meetingmind.com / demo1234",
+    "somethingWentWrong": "Something went wrong"
+  },
+  "home": {
+    "recentRecordings": "Recent Recordings",
+    "noRecordings": "No recordings yet",
+    "recordingSaved": "Recording saved",
+    "analysisComplete": "Analysis complete! Click View to see results.",
+    "analysisFailed": "Analysis failed. You can retry.",
+    "uploaded": "Uploaded! Analysis started...",
+    "uploadFailed": "Upload failed",
+    "recordingDeleted": "Recording deleted",
+    "deleteError": "Could not delete — file may be in use",
+    "deleteTitle": "Delete Recording?",
+    "deleteMessage": "This will permanently delete the recording files. This cannot be undone.",
+    "deleteMessageCloud": "This will permanently delete the recording files and remove it from the cloud. This cannot be undone."
+  },
+  "session": {
+    "clickToStart": "Click to start recording",
+    "audioCapture": "Audio capture",
+    "recording": "Recording",
+    "savingRecording": "Saving recording...",
+    "pleaseWait": "Please wait"
+  },
+  "recording": {
+    "meetingAnalysis": "Meeting Analysis",
+    "summary": "Summary",
+    "transcript": "Transcript",
+    "emotions": "Emotions",
+    "insights": "Insights",
+    "processing": "Processing meeting...",
+    "processingTime": "This may take a few minutes",
+    "notAvailable": "Meeting data not available",
+    "keyTopics": "Key Topics",
+    "actionItems": "Action Items",
+    "assignee": "Assignee",
+    "due": "Due",
+    "speakerDistribution": "Speaker Distribution",
+    "sentiment": "Sentiment",
+    "decisionsMade": "Decisions Made",
+    "followUps": "Follow-ups",
+    "owner": "Owner",
+    "noInsights": "No decisions or follow-ups were identified.",
+    "analyze": "Analyze",
+    "retry": "Retry",
+    "view": "View",
+    "uploading": "Uploading...",
+    "statusRecorded": "Recorded",
+    "statusUploaded": "Uploaded",
+    "statusTranscribing": "Transcribing...",
+    "statusAnalyzing": "Analyzing...",
+    "statusReady": "Ready",
+    "statusError": "Error"
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "email": "Email",
+    "server": "Server",
+    "status": "Status",
+    "connected": "Connected",
+    "signOut": "Sign Out",
+    "about": "About",
+    "version": "MeetingMind Desktop v1.0.0",
+    "storageInfo": "Recordings are stored locally in ~/MeetingMind/recordings",
+    "uploadInfo": "Audio is uploaded to your server for transcription & analysis"
+  },
+  "meetingTypes": {
+    "standup": "Standup",
+    "brainstorm": "Brainstorm",
+    "one_on_one": "1:1",
+    "client_call": "Client Call",
+    "team_sync": "Team Sync",
+    "interview": "Interview",
+    "presentation": "Presentation",
+    "training": "Training",
+    "retrospective": "Retrospective",
+    "planning": "Planning",
+    "general": "General"
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "errors": {
+    "EMAIL_ALREADY_REGISTERED": "Email already registered",
+    "INVALID_CREDENTIALS": "Invalid email or password",
+    "INVALID_RESET_TOKEN": "Invalid or expired reset token",
+    "PASSWORD_TOO_SHORT": "Password must be at least 6 characters",
+    "USER_NOT_FOUND": "User not found",
+    "NETWORK_ERROR": "Cannot connect to server. Is the backend running?"
+  },
+  "common": {
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "Error",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "rename": "Rename"
+  }
+}

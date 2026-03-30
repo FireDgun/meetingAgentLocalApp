@@ -1,0 +1,120 @@
+{
+  "app": {
+    "name": "MeetingMind"
+  },
+  "auth": {
+    "signInToContinue": "התחבר כדי להמשיך",
+    "createYourAccount": "צור את החשבון שלך",
+    "createAccount": "יצירת חשבון",
+    "signIn": "התחברות",
+    "signingIn": "מתחבר...",
+    "creatingAccount": "יוצר חשבון...",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "alreadyHaveAccount": "כבר יש לך חשבון?",
+    "dontHaveAccount": "אין לך חשבון?",
+    "createOne": "צור חשבון",
+    "serverSettings": "הגדרות שרת",
+    "apiUrl": "כתובת API",
+    "demo": "דמו: demo@meetingmind.com / demo1234",
+    "somethingWentWrong": "משהו השתבש"
+  },
+  "home": {
+    "recentRecordings": "הקלטות אחרונות",
+    "noRecordings": "אין עדיין הקלטות",
+    "recordingSaved": "ההקלטה נשמרה",
+    "analysisComplete": "הניתוח הושלם! לחץ על צפייה לראות תוצאות.",
+    "analysisFailed": "הניתוח נכשל. ניתן לנסות שוב.",
+    "uploaded": "הועלה! הניתוח התחיל...",
+    "uploadFailed": "ההעלאה נכשלה",
+    "recordingDeleted": "ההקלטה נמחקה",
+    "deleteError": "לא ניתן למחוק — ייתכן שהקובץ בשימוש",
+    "deleteTitle": "למחוק הקלטה?",
+    "deleteMessage": "פעולה זו תמחק לצמיתות את קבצי ההקלטה. לא ניתן לבטל.",
+    "deleteMessageCloud": "פעולה זו תמחק לצמיתות את קבצי ההקלטה ותסיר אותה מהענן. לא ניתן לבטל."
+  },
+  "session": {
+    "clickToStart": "לחץ להתחיל הקלטה",
+    "audioCapture": "הקלטת אודיו",
+    "recording": "מקליט",
+    "savingRecording": "שומר הקלטה...",
+    "pleaseWait": "אנא המתן"
+  },
+  "recording": {
+    "meetingAnalysis": "ניתוח פגישה",
+    "summary": "סיכום",
+    "transcript": "תמליל",
+    "emotions": "רגשות",
+    "insights": "תובנות",
+    "processing": "מעבד פגישה...",
+    "processingTime": "זה עשוי לקחת מספר דקות",
+    "notAvailable": "נתוני הפגישה אינם זמינים",
+    "keyTopics": "נושאים מרכזיים",
+    "actionItems": "משימות",
+    "assignee": "אחראי",
+    "due": "תאריך יעד",
+    "speakerDistribution": "חלוקת דוברים",
+    "sentiment": "סנטימנט",
+    "decisionsMade": "החלטות שהתקבלו",
+    "followUps": "מעקבים",
+    "owner": "אחראי",
+    "noInsights": "לא זוהו החלטות או מעקבים.",
+    "analyze": "נתח",
+    "retry": "נסה שוב",
+    "view": "צפייה",
+    "uploading": "מעלה...",
+    "statusRecorded": "הוקלט",
+    "statusUploaded": "הועלה",
+    "statusTranscribing": "מתמלל...",
+    "statusAnalyzing": "מנתח...",
+    "statusReady": "מוכן",
+    "statusError": "שגיאה"
+  },
+  "settings": {
+    "title": "הגדרות",
+    "account": "חשבון",
+    "email": "אימייל",
+    "server": "שרת",
+    "status": "סטטוס",
+    "connected": "מחובר",
+    "signOut": "התנתק",
+    "about": "אודות",
+    "version": "MeetingMind Desktop v1.0.0",
+    "storageInfo": "ההקלטות נשמרות מקומית בתיקיית ~/MeetingMind/recordings",
+    "uploadInfo": "האודיו מועלה לשרת שלך לתמלול וניתוח"
+  },
+  "meetingTypes": {
+    "standup": "סטנדאפ",
+    "brainstorm": "סיעור מוחות",
+    "one_on_one": "1:1",
+    "client_call": "שיחת לקוח",
+    "team_sync": "סנכרון צוות",
+    "interview": "ראיון",
+    "presentation": "מצגת",
+    "training": "הדרכה",
+    "retrospective": "רטרוספקטיבה",
+    "planning": "תכנון",
+    "general": "כללי"
+  },
+  "nav": {
+    "home": "בית",
+    "settings": "הגדרות"
+  },
+  "errors": {
+    "EMAIL_ALREADY_REGISTERED": "האימייל כבר רשום",
+    "INVALID_CREDENTIALS": "אימייל או סיסמה שגויים",
+    "INVALID_RESET_TOKEN": "קישור איפוס לא תקין או שפג תוקפו",
+    "PASSWORD_TOO_SHORT": "הסיסמה חייבת להכיל לפחות 6 תווים",
+    "USER_NOT_FOUND": "המשתמש לא נמצא",
+    "NETWORK_ERROR": "לא ניתן להתחבר לשרת. האם הבקנד פועל?"
+  },
+  "common": {
+    "back": "חזרה",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "save": "שמירה",
+    "cancel": "ביטול",
+    "delete": "מחיקה",
+    "rename": "שינוי שם"
+  }
+}

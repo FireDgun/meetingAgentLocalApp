@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+out/
+release/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Electron build artifacts
+*.dmg
+*.AppImage
+*.exe
+*.snap
+*.deb
+*.rpm
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+coverage/
+
+# Local database
+*.db
+*.sqlite

@@ -1,0 +1,206 @@
+export type Lang = "en" | "he";
+
+export const translations = {
+  en: {
+    nav: {
+      features: "Features",
+      pricing: "Pricing",
+      faq: "FAQ",
+      download: "Download",
+      signIn: "Sign In",
+    },
+    hero: {
+      badge: "AI-Powered Meeting Intelligence",
+      title1: "Transform Every Meeting",
+      title2: "Into Actionable Insights",
+      subtitle: "Record, transcribe, and analyze your meetings automatically. Get instant summaries, action items, decisions, and emotional insights — all powered by AI.",
+      cta: "Download Free",
+      ctaSecondary: "See How It Works",
+    },
+    features: {
+      title: "Everything You Need",
+      subtitle: "From recording to insights, MeetingMind handles the entire meeting lifecycle",
+      items: [
+        { title: "One-Click Recording", desc: "Start recording your screen and audio with a single click or global hotkey. Works with any meeting platform." },
+        { title: "AI Transcription", desc: "Accurate speech-to-text with speaker identification. Supports multiple languages including Hebrew and English." },
+        { title: "Smart Summaries", desc: "Get concise meeting summaries, key topics, and important discussion points — automatically generated." },
+        { title: "Action Items", desc: "Automatically extract action items with assignees and deadlines. Never miss a follow-up again." },
+        { title: "Meeting Types", desc: "Auto-detects meeting type (standup, 1:1, brainstorm, client call) and tailors analysis accordingly." },
+        { title: "Team Dashboard", desc: "Organization-wide analytics. See employee activity, meeting patterns, and team insights at a glance." },
+      ],
+    },
+    howItWorks: {
+      title: "How It Works",
+      steps: [
+        { num: "01", title: "Record", desc: "Open the desktop app and click record. MeetingMind captures your screen and audio." },
+        { num: "02", title: "Transcribe", desc: "AI automatically transcribes the meeting with speaker labels and timestamps." },
+        { num: "03", title: "Analyze", desc: "Get summaries, action items, decisions, key topics, and sentiment analysis." },
+        { num: "04", title: "Act", desc: "Review insights in the web dashboard. Share with your team and track follow-ups." },
+      ],
+    },
+    pricing: {
+      title: "Simple, Transparent Pricing",
+      subtitle: "Start free, upgrade as you grow",
+      monthly: "/month",
+      plans: [
+        {
+          name: "Free",
+          price: "0",
+          desc: "For individuals getting started",
+          features: ["5 meetings/month", "30 min max per meeting", "Basic analysis", "1 computer"],
+          cta: "Get Started",
+          popular: false,
+        },
+        {
+          name: "Pro",
+          price: "19",
+          desc: "For professionals who need more",
+          features: ["Unlimited meetings", "2 hour max per meeting", "Full analysis & insights", "3 computers", "Export to PDF & Markdown"],
+          cta: "Start Pro Trial",
+          popular: true,
+        },
+        {
+          name: "Team",
+          price: "49",
+          desc: "For teams and organizations",
+          features: ["Everything in Pro", "5 team seats included", "Admin dashboard", "Team analytics", "Priority support"],
+          cta: "Start Team Trial",
+          popular: false,
+        },
+        {
+          name: "Enterprise",
+          price: "Custom",
+          desc: "For large organizations",
+          features: ["Unlimited seats", "SSO integration", "Custom retention policies", "Dedicated support", "On-premise option"],
+          cta: "Contact Sales",
+          popular: false,
+        },
+      ],
+    },
+    faq: {
+      title: "Frequently Asked Questions",
+      items: [
+        { q: "What meetings does MeetingMind work with?", a: "MeetingMind works with any meeting platform — Zoom, Google Meet, Microsoft Teams, or any other app. It records your screen and audio, so it's platform-agnostic." },
+        { q: "Is my data secure?", a: "Yes. Your recordings are processed securely and can be deleted at any time. We use industry-standard encryption for data in transit and at rest." },
+        { q: "Does it support Hebrew?", a: "Yes! MeetingMind supports both English and Hebrew. The AI automatically detects the meeting language and provides analysis in the same language." },
+        { q: "Can I use it on multiple computers?", a: "Yes. Free plan includes 1 computer, Pro includes 3, and Team/Enterprise include unlimited computers." },
+        { q: "How accurate is the transcription?", a: "We use Google's Gemini 2.0 Flash for transcription, which provides industry-leading accuracy across multiple languages." },
+      ],
+    },
+    footer: {
+      tagline: "AI-powered meeting intelligence for modern teams.",
+      product: "Product",
+      features: "Features",
+      pricing: "Pricing",
+      download: "Download",
+      company: "Company",
+      about: "About",
+      privacy: "Privacy Policy",
+      terms: "Terms of Service",
+      rights: "All rights reserved.",
+    },
+  },
+  he: {
+    nav: {
+      features: "תכונות",
+      pricing: "מחירים",
+      faq: "שאלות נפוצות",
+      download: "הורדה",
+      signIn: "התחברות",
+    },
+    hero: {
+      badge: "מודיעין פגישות מבוסס AI",
+      title1: "הפוך כל פגישה",
+      title2: "לתובנות מעשיות",
+      subtitle: "הקלט, תמלל ונתח את הפגישות שלך באופן אוטומטי. קבל סיכומים מיידיים, משימות, החלטות ותובנות רגשיות — הכל מופעל על ידי AI.",
+      cta: "הורד בחינם",
+      ctaSecondary: "ראה איך זה עובד",
+    },
+    features: {
+      title: "כל מה שאתה צריך",
+      subtitle: "מהקלטה ועד תובנות, MeetingMind מנהל את כל מחזור הפגישה",
+      items: [
+        { title: "הקלטה בלחיצה אחת", desc: "התחל להקליט את המסך והשמע בלחיצה אחת או קיצור מקשים. עובד עם כל פלטפורמת פגישות." },
+        { title: "תמלול AI", desc: "דיבור-לטקסט מדויק עם זיהוי דוברים. תומך במספר שפות כולל עברית ואנגלית." },
+        { title: "סיכומים חכמים", desc: "קבל סיכומי פגישה תמציתיים, נושאים מרכזיים ונקודות דיון חשובות — שנוצרים אוטומטית." },
+        { title: "משימות", desc: "חילוץ אוטומטי של משימות עם אחראים ותאריכי יעד. לעולם אל תפספס מעקב." },
+        { title: "סוגי פגישות", desc: "זיהוי אוטומטי של סוג הפגישה (סטנדאפ, 1:1, סיעור מוחות, שיחת לקוח) והתאמת הניתוח בהתאם." },
+        { title: "לוח בקרה לצוות", desc: "ניתוחים ברמת הארגון. צפה בפעילות עובדים, דפוסי פגישות ותובנות צוותיות במבט." },
+      ],
+    },
+    howItWorks: {
+      title: "איך זה עובד",
+      steps: [
+        { num: "01", title: "הקלט", desc: "פתח את אפליקציית שולחן העבודה ולחץ הקלט. MeetingMind מקליט את המסך והשמע." },
+        { num: "02", title: "תמלל", desc: "AI מתמלל אוטומטית את הפגישה עם תוויות דוברים וחותמות זמן." },
+        { num: "03", title: "נתח", desc: "קבל סיכומים, משימות, החלטות, נושאים מרכזיים וניתוח סנטימנט." },
+        { num: "04", title: "פעל", desc: "סקור תובנות בלוח הבקרה. שתף עם הצוות ועקוב אחר מעקבים." },
+      ],
+    },
+    pricing: {
+      title: "מחירים פשוטים ושקופים",
+      subtitle: "התחל בחינם, שדרג ככל שתגדל",
+      monthly: "/חודש",
+      plans: [
+        {
+          name: "חינם",
+          price: "0",
+          desc: "ליחידים שמתחילים",
+          features: ["5 פגישות/חודש", "30 דקות מקסימום לפגישה", "ניתוח בסיסי", "מחשב 1"],
+          cta: "התחל",
+          popular: false,
+        },
+        {
+          name: "Pro",
+          price: "19",
+          desc: "למקצוענים שצריכים יותר",
+          features: ["פגישות ללא הגבלה", "2 שעות מקסימום לפגישה", "ניתוח מלא ותובנות", "3 מחשבים", "ייצוא ל-PDF ו-Markdown"],
+          cta: "התחל Pro",
+          popular: true,
+        },
+        {
+          name: "Team",
+          price: "49",
+          desc: "לצוותות וארגונים",
+          features: ["הכל ב-Pro", "5 מושבי צוות כלולים", "לוח מנהל", "ניתוחי צוות", "תמיכה מועדפת"],
+          cta: "התחל Team",
+          popular: false,
+        },
+        {
+          name: "Enterprise",
+          price: "מותאם",
+          desc: "לארגונים גדולים",
+          features: ["מושבים ללא הגבלה", "אינטגרציית SSO", "מדיניות שמירה מותאמת", "תמיכה ייעודית", "אפשרות On-premise"],
+          cta: "צור קשר",
+          popular: false,
+        },
+      ],
+    },
+    faq: {
+      title: "שאלות נפוצות",
+      items: [
+        { q: "עם אילו פגישות MeetingMind עובד?", a: "MeetingMind עובד עם כל פלטפורמת פגישות — Zoom, Google Meet, Microsoft Teams, או כל אפליקציה אחרת. הוא מקליט את המסך והשמע, אז הוא אגנוסטי לפלטפורמה." },
+        { q: "האם המידע שלי מאובטח?", a: "כן. ההקלטות שלך מעובדות באופן מאובטח וניתן למחוק אותן בכל עת. אנו משתמשים בהצפנה תקנית בתעשייה." },
+        { q: "האם יש תמיכה בעברית?", a: "כן! MeetingMind תומך גם בעברית וגם באנגלית. ה-AI מזהה אוטומטית את שפת הפגישה ומספק ניתוח באותה שפה." },
+        { q: "אפשר להשתמש במספר מחשבים?", a: "כן. תוכנית חינם כוללת מחשב 1, Pro כולל 3, ו-Team/Enterprise כוללים ללא הגבלה." },
+        { q: "כמה מדויק התמלול?", a: "אנו משתמשים ב-Gemini 2.0 Flash של Google לתמלול, המספק דיוק מוביל בתעשייה במגוון שפות." },
+      ],
+    },
+    footer: {
+      tagline: "מודיעין פגישות מבוסס AI לצוותים מודרניים.",
+      product: "מוצר",
+      features: "תכונות",
+      pricing: "מחירים",
+      download: "הורדה",
+      company: "חברה",
+      about: "אודות",
+      privacy: "מדיניות פרטיות",
+      terms: "תנאי שימוש",
+      rights: "כל הזכויות שמורות.",
+    },
+  },
+} as const;
+
+export function getTranslations(lang: Lang) {
+  return translations[lang];
+}

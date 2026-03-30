@@ -1,0 +1,149 @@
+name: Build & Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version tag (e.g., v1.0.0)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  build-desktop:
+    name: Build Desktop (${{ matrix.os }})
+    strategy:
+      matrix:
+        include:
+          - os: windows-latest
+            platform: win
+            ext: exe
+          - os: macos-latest
+            platform: mac
+            ext: dmg
+          - os: ubuntu-latest
+            platform: linux
+            ext: AppImage
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+
+      - name: Install dependencies
+        run: cd desktop && npm ci
+
+      - name: Download FFmpeg
+        run: cd desktop && node scripts/download-ffmpeg.js
+
+      - name: Build app
+        run: cd desktop && npm run build
+
+      - name: Build installer
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: cd desktop && npx electron-builder --${{ matrix.platform }} --publish always
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.platform }}
+          path: desktop/release/*.{exe,dmg,AppImage,yml}
+          if-no-files-found: warn
+
+  build-web:
+    name: Build Web App
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install & Build
+        run: cd web && npm ci && npm run build
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-dist
+          path: web/dist/
+
+  build-landing:
+    name: Build Landing Page
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: landing/package-lock.json
+
+      - name: Install & Build
+        run: cd landing && npm ci && npm run build
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: landing-dist
+          path: landing/dist/
+
+  create-release:
+    name: Create GitHub Release
+    needs: [build-desktop, build-web]
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts/
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name || github.event.inputs.version }}
+          name: "MeetingMind ${{ github.ref_name || github.event.inputs.version }}"
+          body: |
+            ## What's New
+
+            See [CHANGELOG](CHANGELOG.md) for details.
+
+            ## Downloads
+
+            | Platform | Download |
+            |----------|----------|
+            | Windows | MeetingMind-Setup.exe |
+            | macOS (Intel) | MeetingMind-x64.dmg |
+            | macOS (Apple Silicon) | MeetingMind-arm64.dmg |
+            | Linux | MeetingMind.AppImage |
+          files: |
+            artifacts/desktop-win/*
+            artifacts/desktop-mac/*
+            artifacts/desktop-linux/*
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,100 @@
+{
+  "appId": "com.meetingmind.desktop",
+  "productName": "MeetingMind",
+  "copyright": "Copyright © 2024 MeetingMind",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "node_modules/**/*",
+    "!node_modules/ffmpeg-static/**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "ffmpeg-bin/${os}",
+      "to": "ffmpeg",
+      "filter": ["**/*"]
+    }
+  ],
+  "publish": [
+    {
+      "provider": "github",
+      "owner": "meetingmind",
+      "repo": "meetingmind-desktop"
+    }
+  ],
+  "_win_code_signing_note": "Windows code signing is configured via environment variables: CSC_LINK (path or URL to .pfx certificate) and CSC_KEY_PASSWORD (certificate password). electron-builder reads these automatically during build.",
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.ico",
+    "artifactName": "MeetingMind-Setup-${version}.${ext}",
+    "signingHashAlgorithms": ["sha256"],
+    "signDlls": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "MeetingMind",
+    "installerIcon": "assets/icon.ico",
+    "uninstallerIcon": "assets/icon.ico",
+    "installerHeaderIcon": "assets/icon.ico",
+    "deleteAppDataOnUninstall": false,
+    "runAfterFinish": true,
+    "license": "LICENSE"
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64", "arm64"]
+      }
+    ],
+    "icon": "assets/icon.icns",
+    "category": "public.app-category.productivity",
+    "artifactName": "MeetingMind-${version}-${arch}.${ext}",
+    "hardenedRuntime": true,
+    "gatekeeperAssess": false,
+    "entitlements": "entitlements.mac.plist",
+    "entitlementsInherit": "entitlements.mac.plist",
+    "afterSign": "scripts/notarize.js"
+  },
+  "dmg": {
+    "contents": [
+      {
+        "x": 130,
+        "y": 220
+      },
+      {
+        "x": 410,
+        "y": 220,
+        "type": "link",
+        "path": "/Applications"
+      }
+    ],
+    "window": {
+      "width": 540,
+      "height": 380
+    }
+  },
+  "linux": {
+    "target": [
+      {
+        "target": "AppImage",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.png",
+    "category": "Office",
+    "artifactName": "MeetingMind-${version}.${ext}"
+  }
+}
